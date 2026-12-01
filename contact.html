@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio จิรัชยา บัวมาศ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Prompt', 'sans-serif'] } } } };
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = 1;
+        t.src = 'https://placehold.co/400x400/fbcfe8/be185d?text=QR+Code';
+      }
+    }, true);
+  </script>
+</head>
+<body class="bg-pink-50 text-gray-700 font-sans antialiased">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-pink-600">Jirachaya<span class="text-pink-400">.portfolio</span></a>
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="index.html" class="text-gray-600 hover:text-pink-500">หน้าแรก</a></li>
+        <li><a href="about.html" class="text-gray-600 hover:text-pink-500">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-gray-600 hover:text-pink-500">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-gray-600 hover:text-pink-500">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="text-pink-600 font-semibold border-b-2 border-pink-500 pb-1">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden text-2xl text-pink-600" aria-label="เปิดเมนู">☰</button>
+    </nav>
+    <ul id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 py-3 space-y-3 text-sm">
+      <li><a href="index.html" class="block text-gray-600">หน้าแรก</a></li>
+      <li><a href="about.html" class="block text-gray-600">ประวัติส่วนตัว</a></li>
+      <li><a href="projects.html" class="block text-gray-600">ผลงาน</a></li>
+      <li><a href="activities.html" class="block text-gray-600">กิจกรรม &amp; เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block text-pink-600 font-semibold">ติดต่อ</a></li>
+    </ul>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12">
+    <h1 class="text-3xl font-bold text-gray-800">ติดต่อฉัน</h1>
+    <p class="text-gray-500 mt-1">ยินดีตอบทุกคำถามเกี่ยวกับ Portfolio และผลงานค่ะ</p>
+
+    <div class="grid md:grid-cols-2 gap-8 mt-8">
+
+      <!-- ===== CONTACT INFO ===== -->
+      <section class="space-y-6">
+        <div class="bg-white rounded-2xl p-6 shadow-sm space-y-4 text-sm">
+          <p class="flex items-center gap-3"><span class="text-xl">✉️</span><span><span class="block text-xs text-pink-500">อีเมล</span>jirachaya.b@example.com</span></p>
+          <p class="flex items-center gap-3"><span class="text-xl">📞</span><span><span class="block text-xs text-pink-500">โทรศัพท์</span>081-234-5678</span></p>
+          <p class="flex items-center gap-3"><span class="text-xl">💬</span><span><span class="block text-xs text-pink-500">Line ID</span>@jirachaya</span></p>
+          <p class="flex items-center gap-3"><span class="text-xl">📸</span><span><span class="block text-xs text-pink-500">Instagram</span>@jirachaya.b</span></p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-white rounded-2xl p-4 shadow-sm text-center">
+            <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~jirachaya"
+                 alt="QR Code Line" class="w-full aspect-square object-cover rounded-xl">
+            <p class="text-xs text-gray-600 mt-2">สแกนเพิ่มเพื่อน Line</p>
+          </div>
+          <div class="bg-white rounded-2xl p-4 shadow-sm text-center">
+            <!-- เปลี่ยนเป็นรูป QR Code Instagram ของคุณ: images/qr-ig.png -->
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://instagram.com/jirachaya.b"
+                 alt="QR Code Instagram" class="w-full aspect-square object-cover rounded-xl">
+            <p class="text-xs text-gray-600 mt-2">สแกนเปิด Instagram</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT FORM ===== -->
+      <section class="bg-white rounded-3xl p-6 md:p-8 shadow-sm">
+        <h2 class="text-xl font-bold text-gray-800 mb-5">ส่งข้อความถึงฉัน</h2>
+        <form id="contactForm" class="space-y-4">
+          <div>
+            <label for="name" class="block text-sm text-gray-600 mb-1">ชื่อ</label>
+            <input id="name" type="text" required placeholder="ชื่อ-นามสกุลของคุณ"
+                   class="w-full border border-pink-200 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-pink-300">
+          </div>
+          <div>
+            <label for="email" class="block text-sm text-gray-600 mb-1">อีเมล</label>
+            <input id="email" type="email" required placeholder="you@example.com"
+                   class="w-full border border-pink-200 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-pink-300">
+          </div>
+          <div>
+            <label for="message" class="block text-sm text-gray-600 mb-1">ข้อความ</label>
+            <textarea id="message" rows="5" required placeholder="พิมพ์ข้อความที่นี่..."
+                      class="w-full border border-pink-200 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-pink-300"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-pink-500 hover:bg-pink-600 text-white font-medium py-3 rounded-full shadow-lg shadow-pink-200 transition">ส่งข้อความ</button>
+          <p id="formMsg" class="hidden text-center text-sm text-green-600">ส่งข้อความเรียบร้อยแล้ว ขอบคุณค่ะ 💗</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-pink-100 mt-16">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© 2026 นางสาวจิรัชยา บัวมาศ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex gap-5">
+        <a href="index.html" class="hover:text-pink-600">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-600">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-600">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-600">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-600">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // ฟอร์มตัวอย่าง (ยังไม่ส่งข้อมูลจริง ถ้าต้องการให้ส่งอีเมลได้ ให้เชื่อมกับ Formspree / EmailJS)
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('formMsg').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

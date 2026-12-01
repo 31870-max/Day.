@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Portfolio จิรัชยา บัวมาศ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Prompt', 'sans-serif'] } } } };
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = 1;
+        t.src = 'https://placehold.co/800x600/fbcfe8/be185d?text=Image+Placeholder';
+      }
+    }, true);
+  </script>
+</head>
+<body class="bg-pink-50 text-gray-700 font-sans antialiased">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-pink-600">Jirachaya<span class="text-pink-400">.portfolio</span></a>
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="index.html" class="text-gray-600 hover:text-pink-500">หน้าแรก</a></li>
+        <li><a href="about.html" class="text-pink-600 font-semibold border-b-2 border-pink-500 pb-1">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-gray-600 hover:text-pink-500">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-gray-600 hover:text-pink-500">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="text-gray-600 hover:text-pink-500">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden text-2xl text-pink-600" aria-label="เปิดเมนู">☰</button>
+    </nav>
+    <ul id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 py-3 space-y-3 text-sm">
+      <li><a href="index.html" class="block text-gray-600">หน้าแรก</a></li>
+      <li><a href="about.html" class="block text-pink-600 font-semibold">ประวัติส่วนตัว</a></li>
+      <li><a href="projects.html" class="block text-gray-600">ผลงาน</a></li>
+      <li><a href="activities.html" class="block text-gray-600">กิจกรรม &amp; เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block text-gray-600">ติดต่อ</a></li>
+    </ul>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12 space-y-14">
+
+    <!-- ===== ABOUT INTRO ===== -->
+    <section class="grid md:grid-cols-5 gap-8 items-start">
+      <div class="md:col-span-2 space-y-4">
+        <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนของคุณ: images/about-study.jpg -->
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+             alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-3xl shadow-lg">
+        <!-- เปลี่ยนเป็นรูปมุมอ่านหนังสือ/ห้องสมุดของคุณ: images/about-library.jpg -->
+        <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?auto=format&fit=crop&w=800&q=80"
+             alt="มุมอ่านหนังสือ" class="w-full aspect-video object-cover rounded-3xl shadow">
+      </div>
+
+      <div class="md:col-span-3">
+        <h1 class="text-3xl font-bold text-gray-800">ประวัติส่วนตัว</h1>
+        <div class="mt-5 bg-white rounded-2xl p-6 shadow-sm space-y-2 text-sm">
+          <p><span class="text-pink-500 font-medium w-32 inline-block">ชื่อ-นามสกุล</span> นางสาวจิรัชยา บัวมาศ</p>
+          <p><span class="text-pink-500 font-medium w-32 inline-block">ชื่อเล่น</span> ใบบัว (ตัวอย่าง)</p>
+          <p><span class="text-pink-500 font-medium w-32 inline-block">วันเกิด</span> 14 กุมภาพันธ์ 2551 (ตัวอย่าง)</p>
+          <p><span class="text-pink-500 font-medium w-32 inline-block">สายการเรียน</span> วิทย์-คณิต (ตัวอย่าง)</p>
+          <p><span class="text-pink-500 font-medium w-32 inline-block">สาขาที่สนใจ</span> วิทยาการคอมพิวเตอร์ / เทคโนโลยีสิ่งแวดล้อม (ตัวอย่าง)</p>
+        </div>
+
+        <h2 class="text-xl font-bold text-gray-800 mt-8">ข้อมูลการศึกษา</h2>
+        <div class="mt-4 relative border-l-2 border-pink-300 pl-6 space-y-6">
+          <div>
+            <span class="absolute -left-[9px] w-4 h-4 bg-pink-500 rounded-full"></span>
+            <p class="text-xs text-pink-500 font-medium">2566 – ปัจจุบัน</p>
+            <h3 class="font-semibold text-gray-800">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</h3>
+            <p class="text-sm text-gray-600">ระดับมัธยมศึกษาตอนปลาย · แผนการเรียนวิทย์-คณิต</p>
+            <p class="mt-2 inline-block bg-pink-100 text-pink-700 text-sm font-semibold px-3 py-1 rounded-full">GPAX 3.85 (ตัวอย่าง)</p>
+          </div>
+          <div>
+            <span class="absolute -left-[9px] w-4 h-4 bg-pink-300 rounded-full"></span>
+            <p class="text-xs text-pink-500 font-medium">2563 – 2565</p>
+            <h3 class="font-semibold text-gray-800">โรงเรียนมัธยมต้นตัวอย่าง</h3>
+            <p class="text-sm text-gray-600">ระดับมัธยมศึกษาตอนต้น · GPA 3.92 (ตัวอย่าง)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATEMENT OF PURPOSE ===== -->
+    <section class="bg-white rounded-3xl p-8 md:p-10 shadow-sm">
+      <h2 class="text-2xl font-bold text-gray-800">Statement of Purpose</h2>
+      <p class="text-pink-500 text-sm mb-4">เหตุผลที่อยากศึกษาต่อ (ข้อความตัวอย่าง — แก้ไขเป็นของตัวเอง)</p>
+      <div class="space-y-4 text-gray-600 leading-relaxed">
+        <p>ดิฉันเริ่มสนใจเทคโนโลยีและสิ่งแวดล้อมตั้งแต่ได้ทำโครงงานสกัดสีย้อมธรรมชาติในชั้น ม.4 ซึ่งทำให้เห็นว่าความรู้ในห้องเรียนสามารถนำมาแก้ปัญหาใกล้ตัวได้จริง</p>
+        <p>ต่อมาได้พัฒนาแอปพลิเคชันช่วยคัดแยกขยะ จึงค้นพบว่าการเขียนโปรแกรมเป็นเครื่องมือที่ทรงพลังในการสร้างการเปลี่ยนแปลง ดิฉันจึงตั้งใจศึกษาต่อในสาขาที่ผสานเทคโนโลยีเข้ากับการพัฒนาอย่างยั่งยืน</p>
+        <p>เป้าหมายของดิฉันคือการเป็นนักพัฒนาที่สร้างนวัตกรรมเพื่อสังคม และพร้อมเรียนรู้ ทำงานเป็นทีม และรับผิดชอบต่อสิ่งที่ลงมือทำเสมอ</p>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section>
+      <h2 class="text-2xl font-bold text-gray-800 mb-6">ทักษะความสามารถ</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center gap-3 mb-3"><span class="text-2xl">💻</span><h3 class="font-semibold">การเขียนโปรแกรม</h3></div>
+          <p class="text-sm text-gray-500 mb-3">HTML, CSS, JavaScript, Python</p>
+          <div class="h-2 bg-pink-100 rounded-full"><div class="h-2 bg-pink-500 rounded-full w-4/5"></div></div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center gap-3 mb-3"><span class="text-2xl">🔬</span><h3 class="font-semibold">การทดลองวิทยาศาสตร์</h3></div>
+          <p class="text-sm text-gray-500 mb-3">ออกแบบการทดลอง วิเคราะห์ข้อมูล</p>
+          <div class="h-2 bg-pink-100 rounded-full"><div class="h-2 bg-pink-500 rounded-full w-[85%]"></div></div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center gap-3 mb-3"><span class="text-2xl">🎨</span><h3 class="font-semibold">การออกแบบกราฟิก</h3></div>
+          <p class="text-sm text-gray-500 mb-3">Canva, Figma</p>
+          <div class="h-2 bg-pink-100 rounded-full"><div class="h-2 bg-pink-500 rounded-full w-3/4"></div></div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center gap-3 mb-3"><span class="text-2xl">🗣️</span><h3 class="font-semibold">ภาษาอังกฤษ</h3></div>
+          <p class="text-sm text-gray-500 mb-3">IELTS 6.5 (ตัวอย่าง)</p>
+          <div class="h-2 bg-pink-100 rounded-full"><div class="h-2 bg-pink-500 rounded-full w-4/5"></div></div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center gap-3 mb-3"><span class="text-2xl">🤝</span><h3 class="font-semibold">การทำงานเป็นทีม</h3></div>
+          <p class="text-sm text-gray-500 mb-3">ผู้นำกลุ่มโครงงาน, ประธานชมรม</p>
+          <div class="h-2 bg-pink-100 rounded-full"><div class="h-2 bg-pink-500 rounded-full w-[90%]"></div></div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center gap-3 mb-3"><span class="text-2xl">🎤</span><h3 class="font-semibold">การนำเสนอ</h3></div>
+          <p class="text-sm text-gray-500 mb-3">พูดต่อหน้าชุมชน, ประกวดโครงงาน</p>
+          <div class="h-2 bg-pink-100 rounded-full"><div class="h-2 bg-pink-500 rounded-full w-[70%]"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-pink-100 mt-16">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© 2026 นางสาวจิรัชยา บัวมาศ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex gap-5">
+        <a href="index.html" class="hover:text-pink-600">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-600">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-600">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-600">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-600">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

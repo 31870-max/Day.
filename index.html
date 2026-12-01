@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก | Portfolio จิรัชยา บัวมาศ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Prompt', 'sans-serif'] } } } };
+    // ถ้ารูปโหลดไม่ขึ้น จะแสดงรูปสำรองแทนอัตโนมัติ (ไม่ให้รูปแตก)
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = 1;
+        t.src = 'https://placehold.co/800x600/fbcfe8/be185d?text=Image+Placeholder';
+      }
+    }, true);
+  </script>
+</head>
+<body class="bg-pink-50 text-gray-700 font-sans antialiased">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-pink-600">Jirachaya<span class="text-pink-400">.portfolio</span></a>
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="index.html" class="text-pink-600 font-semibold border-b-2 border-pink-500 pb-1">หน้าแรก</a></li>
+        <li><a href="about.html" class="text-gray-600 hover:text-pink-500">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-gray-600 hover:text-pink-500">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-gray-600 hover:text-pink-500">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="text-gray-600 hover:text-pink-500">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden text-2xl text-pink-600" aria-label="เปิดเมนู">☰</button>
+    </nav>
+    <ul id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 py-3 space-y-3 text-sm">
+      <li><a href="index.html" class="block text-pink-600 font-semibold">หน้าแรก</a></li>
+      <li><a href="about.html" class="block text-gray-600">ประวัติส่วนตัว</a></li>
+      <li><a href="projects.html" class="block text-gray-600">ผลงาน</a></li>
+      <li><a href="activities.html" class="block text-gray-600">กิจกรรม &amp; เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block text-gray-600">ติดต่อ</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-block bg-pink-100 text-pink-600 text-xs font-medium px-3 py-1 rounded-full mb-4">Portfolio for TCAS</span>
+        <h1 class="text-3xl md:text-5xl font-bold text-gray-800 leading-tight">สวัสดีค่ะ <br>ฉันชื่อ <span class="text-pink-500">จิรัชยา บัวมาศ</span></h1>
+        <p class="mt-4 text-gray-600 leading-relaxed">
+          นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา
+          ชอบเรียนรู้สิ่งใหม่ ชอบแก้ปัญหาด้วยความคิดสร้างสรรค์ และอยากนำความรู้ไปพัฒนาสังคมให้ดียิ่งขึ้น
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="projects.html" class="bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-full font-medium shadow-lg shadow-pink-200 transition">ดูผลงานของฉัน</a>
+          <a href="contact.html" class="bg-white hover:bg-pink-100 text-pink-600 border border-pink-300 px-6 py-3 rounded-full font-medium transition">ติดต่อฉัน</a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-3 bg-pink-200 rounded-[2.5rem] rotate-3"></div>
+        <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+        <img src="images/IMG_4055.jpeg"
+             alt="รูปโปรไฟล์ จิรัชยา บัวมาศ"
+             class="relative w-full aspect-square object-cover rounded-[2.5rem] shadow-xl">
+      </div>
+    </section>
+
+    <!-- ===== HIGHLIGHT PROJECTS ===== -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-800">ผลงานเด่น</h2>
+          <p class="text-gray-500 text-sm mt-1">3 ชิ้นงานที่ภูมิใจนำเสนอ</p>
+        </div>
+        <a href="projects.html" class="text-pink-600 hover:underline text-sm">ดูทั้งหมด →</a>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl hover:-translate-y-1 transition">
+          <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project1.jpg -->
+          <img src="images/IMG_3622.jpeg"
+               alt="โครงงานสีย้อมธรรมชาติ" class="w-full aspect-video object-cover">
+          <div class="p-5">
+            <span class="text-xs text-pink-500 font-medium">วิชาการ</span>
+            <h3 class="font-semibold text-gray-800 mt-1">สกัดสีย้อมธรรมชาติจากเปลือกผลไม้</h3>
+            <p class="text-sm text-gray-500 mt-2">โครงงานวิทยาศาสตร์ศึกษาการสกัดสีย้อมผ้าจากวัสดุเหลือใช้ในครัวเรือน</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl hover:-translate-y-1 transition">
+          <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project2.jpg -->
+          <img src="images/IMG_5474.jpeg"
+               alt="แอป Recycle Buddy" class="w-full aspect-video object-cover">
+          <div class="p-5">
+            <span class="text-xs text-pink-500 font-medium">วิชาการ</span>
+            <h3 class="font-semibold text-gray-800 mt-1">แอปพลิเคชัน Recycle Buddy</h3>
+            <p class="text-sm text-gray-500 mt-2">เว็บแอปช่วยแนะนำวิธีคัดแยกขยะ พร้อมระบบสะสมคะแนนความดี</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl hover:-translate-y-1 transition sm:col-span-2 lg:col-span-1">
+          <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project3.jpg -->
+          <img src="images/IMG_3621.jpeg"
+               alt="โปสเตอร์รณรงค์โลกร้อน" class="w-full aspect-video object-cover">
+          <div class="p-5">
+            <span class="text-xs text-pink-500 font-medium">กิจกรรม/สร้างสรรค์</span>
+            <h3 class="font-semibold text-gray-800 mt-1">โปสเตอร์รณรงค์ลดโลกร้อน</h3>
+            <p class="text-sm text-gray-500 mt-2">ชุดงานออกแบบสื่อรณรงค์ที่ได้รับรางวัลระดับโรงเรียน</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-pink-100 mt-16">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© 2026 นางสาวจิรัชยา บัวมาศ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex gap-5">
+        <a href="index.html" class="hover:text-pink-600">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-600">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-600">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-600">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-600">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
